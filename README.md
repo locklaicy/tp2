@@ -1,5 +1,5 @@
 # tp2
-Présentation de mon profil multimédia par Théana Leurot
+# Présentation de mon profil multimédia par Théana Leurot
 ## Pourquoi j'ai choisi le programme TIM
 ## Mon profil multimédia
 ## Mes froces
