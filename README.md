@@ -10,7 +10,7 @@ Profil hybride :
 - Capable de m'investir autant créativement que techniquement dans un projet qui m'intéresse vraiment
 - Aspect créatif via des arts comme le dessin, la vidéeo ou l'écriture
 - Aspect technique via le besoin de réaliser des projets concrets
-## Mes froces
+## Mes forces
 - Soif d'en apprendre toujours plus sur l'univers du multimédia et des aspects qui m'intéressent
 - Créativité, envie de toujours rattacher des projets à des sujets qui me parlent
 ## Mes faiblesses
