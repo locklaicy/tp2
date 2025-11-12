@@ -19,7 +19,7 @@ Profil hybride :
 ## Mon domaine préféré
 Web & Audiovisuel
 - Possibilité de création et de mise en forme dont la seule limite est l'imagination
-- Domaines en constante expantion
+- Domaines en constante expansion
 ## Mon domaine multimédia le moins préféré
 Marketing numérique
 - Moins créatif que commercial
