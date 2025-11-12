@@ -15,7 +15,7 @@ Profil hybride :
 - Créativité, envie de toujours rattacher des projets à des sujets qui me parlent
 ## Mes faiblesses
 - Manque de confiance en moi
-- Difficultés à accpepter des visions divergeant de la mienne sur des projets
+- Difficultés à accpepter des visions divergeantes de la mienne sur des projets
 ## Mon domaine préféré
 Web & Audiovisuel
 - Possibilité de création et de mise en forme dont la seule limite est l'imagination
@@ -26,7 +26,6 @@ Marketing numérique
 - Consiste en de l'exploitation de biais cognitifs pour vendre un produit
 ## Mon premier choix de carrière ou d'études universitaires
 ZQSD Production (Pas encore d'idée de métier précise, mais dans la technique/régie)
-Pourquoi là-bas ?
 - Entreprise française spécialisée dans l'événementiel et la production
 - Milieu du streaming français et de l'E-sport
 - Je m'intéresse déjà un certain nombre de leurs productions (ZEVENT, ZLAN, Table Quest...)
