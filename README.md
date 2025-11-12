@@ -9,7 +9,7 @@
 Profil hybride :
 - Capable de m'investir autant créativement que techniquement dans un projet qui m'intéresse vraiment
 - Aspect créatif via des arts comme le dessin, la vidéeo ou l'écriture
-- Aspect technique via le besoin de réaliser des projets concrèts
+- Aspect technique via le besoin de réaliser des projets concrets
 ## Mes froces
 - Soif d'en apprendre toujours plus sur l'univers du multimédia et des aspects qui m'intéressent
 - Créativité, envie de toujours rattacher des projets à des sujets qui me parlent
@@ -17,12 +17,26 @@ Profil hybride :
 - Manque de confiance en moi
 - Difficultés à accpepter des visions divergeant de la mienne sur des projets
 ## Mon domaine préféré
-
+Web & Audiovisuel
+- Possibilité de création et de mise en forme dont la seule limite est l'imagination
+- Domaines en constante expantion
 ## Mon domaine multimédia le moins préféré
-
+Marketing numérique
+- Moins créatif que commercial
+- Consiste en de l'exploitation de biais cognitifs pour vendre un produit
 ## Mon premier choix de carrière ou d'études universitaires
+ZQSD Production (Pas encore d'idée de métier précise, mais dans la technique/régie)
+Pourquoi là-bas ?
+- Entreprise française spécialisée dans l'événementiel et la production
+- Milieu du streaming français et de l'E-sport
+- Je m'intéresse déjà un certain nombre de leurs productions (ZEVENT, ZLAN, Table Quest...)
 ## Mon deuxième choix de carrière ou d'études universitaires
+Milieu de la production en général
+- Envie de participer à la mise en place et la diffusion de projets concrets et significatifs
+- En tant que technicienne d'abord, mais volonté de monter et gérer mes propres projets
 ## Conclusion
+- Personalité hybride, marquée par une soif de connaissances et envie d'explorer l'univers du multimédia
+- Ambition, volontés et espoir déjà forts pour mon avenir et ma carrière
 ## Moodboard
 ## Mindmap
 ## Flowchart
