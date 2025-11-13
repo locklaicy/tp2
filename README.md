@@ -39,5 +39,6 @@ Milieu de la production en général
 ## Moodboard
 ![Moodboard](https://github.com/locklaicy/tp2/blob/main/tl_moodboard_tp2.jpg)
 ## Mindmap
+![Mindmap](https://github.com/locklaicy/tp2/blob/main/tl_moodboard_tp2.jpg)
 ## Flowchart
 ![Diagrame de flux](https://github.com/locklaicy/tp2/blob/main/tl_diagramme_de_flux.png)
